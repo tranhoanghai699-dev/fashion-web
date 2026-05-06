@@ -1,0 +1,43 @@
+@charset "UTF-8";
+
+* {
+	box-sizing: border-box;
+}
+
+@media only screen and (max-width: 620px) {
+	.menu, .main, .right {
+		width: 100%;
+	}
+}
+
+.navbar-custom {
+	background-color: black;
+	padding: 10px;
+}
+
+.navbar-custom a {
+	color: white;
+	margin-right: 30px;
+	text-decoration: none;
+}
+
+.img-fluid {
+	width: 100%;
+}
+
+.product {
+	text-align: center;
+	width: 200px;
+}
+
+.product img {
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+	display: block;
+}
+
+.product p {
+	font-size: 18px;
+	margin-top: 10px;
+}
